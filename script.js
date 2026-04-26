@@ -18,6 +18,7 @@ function appendNumber(number) {
     updateDisplay();
 }
 
+
 function setOperator(op) {
     if (operator !== null) calculate();
     previousInput = currentInput;
